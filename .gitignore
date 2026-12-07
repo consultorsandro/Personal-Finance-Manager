@@ -1,0 +1,23 @@
+# Configuracoes locais das IDEs
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Diretorios de compilacao
+x64/
+x86/
+Debug/
+Release/
+build/
+
+# Arquivos gerados pela compilacao
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.log
+*.tlog
+
+# Documentacao pessoal de estudo
+/Docs Extras/

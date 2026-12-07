@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Finance_Manager.vcxproj" Id="bd5595e9-eaca-4160-9f0c-6e3ff0e0a0d2" />
+</Solution>
